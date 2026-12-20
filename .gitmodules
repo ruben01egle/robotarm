@@ -1,0 +1,6 @@
+[submodule "robotarm_firmware_lnx"]
+	path = robotarm_firmware_lnx
+	url = https://github.com/ruben01egle/robotarm_firmware_lnx
+[submodule "robotarm_core"]
+	path = robotarm_core
+	url = https://github.com/ruben01egle/robotarm_core

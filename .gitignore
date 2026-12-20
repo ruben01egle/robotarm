@@ -1,0 +1,23 @@
+# Raw photos and videos: too big for GitHub (one video is over 100 MB).
+# The README uses the compressed copies in assets/.
+media/
+
+# Full-resolution STL export (43 MB). The simplified model is assets/robotarm.stl.
+/robotarm.stl
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# colcon, in case someone builds from the top level
+build/
+install/
+log/
