@@ -151,18 +151,12 @@ The report is in German.
 
 ## Project
 
-<img align="right" width="220" src="assets/robotarm_upright_wsamuel.jpg" alt="Samuel next to the arm stretched upright">
+Two consecutive project theses at Hochschule Karlsruhe, over one year (winter 2025/26 and summer 2026).
 
-| | |
-|---|---|
-| Type | two consecutive project theses at Hochschule Karlsruhe |
-| Duration | 1 year (winter 2025/26 and summer 2026) |
-| Supervisor | Prof. Dr.-Ing. Tobias Baas |
-| Team | Ruben Egle, Samuel Wütherich (M.Sc. Robotics and AI in Production) |
+- Team: Ruben Egle, Samuel Wütherich (M.Sc. Robotics and AI in Production)
+- Supervisor: Prof. Dr.-Ing. Tobias Baas
 
 The first thesis built the three main axes and a basic motion control, the second completed the arm to six axes and added motion planning in ROS 2.
-
-<br clear="right">
 
 ## Repositories
 
